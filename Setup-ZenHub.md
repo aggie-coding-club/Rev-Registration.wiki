@@ -1,2 +1,7 @@
 # Setup ZenHub
-After you clicked on the invitation link in your email and registering with ZenHub(by connecting your GitHub account), you can optionally download the plugin for Chrome or Firefox at the link [here](https://www.zenhub.com/extension). This add a tab next to the `Pull Requests` and `Projects` tab that will display ZenHub within the GitHub repository.
+After you clicked on the invitation link in your email and registering with ZenHub(by connecting your GitHub account), you can optionally download the plugin for Chrome or Firefox at the link [here](https://www.zenhub.com/extension). 
+
+This extension adds a tab next to the `Pull Requests` and `Projects` tab that will display ZenHub within the GitHub repository, so you don't have to leave GitHub to access the tasks board.
+
+## About
+Tasks in ZenHub are created as _issues_ within GitHub(see the `Issues` tab). This allows us to reference what task each commit or pull request is in reference to, which will improve the overall organization of tasks & repository.
