@@ -4,4 +4,4 @@ After you clicked on the invitation link in your email and registering with ZenH
 This extension adds a tab next to the `Pull Requests` and `Projects` tab that will display ZenHub within the GitHub repository, so you don't have to leave GitHub to access the tasks board.
 
 ## About
-Tasks in ZenHub are created as _issues_ within GitHub(see the `Issues` tab). This allows us to reference what task each commit or pull request is in reference to, which will improve the overall organization of tasks & repository.
+ZenHub is a type of Kanban board service, which depicts tasks at various stages in order to better track progress. Tasks in ZenHub are created as _issues_ within GitHub(see the `Issues` tab). This allows us to reference what task each commit or pull request is in reference to, which will improve the overall organization of tasks & repository.
