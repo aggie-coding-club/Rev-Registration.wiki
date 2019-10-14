@@ -1,4 +1,4 @@
 Welcome to the Automatic-Aggie-Scheduler wiki!
 
-Install:
-- [ZenHub](github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Install-ZenHub)
+Project Setup and Install:
+- [Setup ZenHub](github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Setup-ZenHub)
