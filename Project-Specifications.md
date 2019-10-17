@@ -29,4 +29,5 @@
   - Needed for work schedules and such
 - Optimizing for:
   - Instructors with highest grade distributions
+  - Minimize time/breaks between classes
   - Minimize distance between classes
