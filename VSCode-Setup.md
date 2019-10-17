@@ -4,3 +4,23 @@ We recommend to use VSCode for the project, as it is very flexible and will work
 ## Recommended Extensions
 
 ## Recommended Settings
+### Running Django Server
+Add this to `.vscode/launch.json` (or create if it doesn't exist)
+```
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Django",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}\\autoscheduler\\manage.py",
+            "args": [
+                "runserver",
+                "--noreload"
+            ],
+            "django": true
+        }
+    ]
+}
+```
