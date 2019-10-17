@@ -17,6 +17,9 @@
 
 ## Version 0.5
 
+- Saving sessions for a user
+  - As in save their sessions for later use
+
 ## Version 1.0
 
 - Full basic feature set implemented

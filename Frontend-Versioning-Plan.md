@@ -25,6 +25,10 @@ on the back-end, so it's important that we determine the design & needed feature
 
 ## Version 0.7
 
+## Version 0.9
+
+- (Interactive) walkthrough/tutorial
+
 ## Version 1.0 - First release
 
 - Full basic feature set implemented
