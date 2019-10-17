@@ -5,7 +5,7 @@ We recommend to use VSCode for the project, as it is very flexible and will work
 
 ## Recommended Settings
 ### Running Django Server
-Add this to `.vscode/launch.json` (or create if it doesn't exist)
+Add this to `.vscode/launch.json` (or create if it doesn't exist). Pressing `F5` will automatically run the Django server.
 ```
 {
     "version": "0.2.0",
