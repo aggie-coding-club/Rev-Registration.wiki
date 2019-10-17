@@ -1,6 +1,6 @@
 # Project Specifications
 
-## Front-end
+## Frontend
 
 - Table/grid schedule layout for displaying courses / a schedule
 - Place to input & select courses
@@ -10,7 +10,7 @@
 - Place to view different possible schedules
   - I.e. the resulting view when trying to find possible combinations of courses to take
 
-## Back-end
+## Backend
 
 - Scraper
 - API/Database access
