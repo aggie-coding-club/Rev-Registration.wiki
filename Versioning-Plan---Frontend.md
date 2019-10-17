@@ -1,15 +1,30 @@
-# Versioning Plan - In Progress
+# Frontend Versioning Plan (In progress)
 
-## Frontend
+What we want/need to do with the frontend(basically the feature list) is going to outline what we need
+on the back-end, so it's important that we determine the design & needed features as soon as we can
 
-### Version 0.0
+## Version 0.0
 
-- Basic Design
+- Rough UI design & theme
 
-### Version 0.1
+## Version 0.1
 
-### Version 0.2
+- Basic UI implementation
+  - Schedule display(outline)
+  - Course search + section displaying
 
-### Version 0.5
+## Version 0.2
 
-## Version 1.0
+- Schedule/courses display
+
+## Version 0.3
+
+- Google log in
+
+## Version 0.5
+
+## Version 0.7
+
+## Version 1.0 - First release
+
+- Full basic feature set implemented

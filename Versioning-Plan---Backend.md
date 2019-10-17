@@ -1,14 +1,22 @@
-# Versioning Plan - Backend
+# Backend Versioning Plan (In progress)
 
 ## Version 0.1
 
-- Scraping & filling the database
-  - Includes making 
+- Scraping Howdy/Compassxe and filling the database
+  - Includes making the models for it
 
 ## Version 0.2
 
+- Basic API retrieval of models
+  - Such as retrieving a list of courses given "CSCE-3" - aka Course Search
+- Google Authentication?
+
 ## Version 0.3
+
+- Can generate rudimentary possible schedules
 
 ## Version 0.5
 
 ## Version 1.0
+
+- Full basic feature set implemented
