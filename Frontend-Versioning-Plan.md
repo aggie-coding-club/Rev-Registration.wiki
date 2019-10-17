@@ -11,7 +11,7 @@ on the back-end, so it's important that we determine the design & needed feature
 
 - Basic UI implementation
   - Schedule display(outline)
-  - Course search + section displaying
+  - Course search + section displaying(outline, not the cells)
 
 ## Version 0.2
 
