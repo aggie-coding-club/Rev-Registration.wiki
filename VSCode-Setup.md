@@ -1,12 +1,29 @@
-# VSCode Setup(In Progress)
+# VS Code Setup(In Progress)
 
-We recommend to use VSCode for the project, as it is very flexible and will work for both backend & frontend. It has a variety of plugins that will assist in the developing of the project.
+We recommend to use VS Code for the project, as it is very flexible and will work for both backend and frontend. It also has a variety of plugins that will assist in the developing of the project.
 
 ## Recommended Extensions
 
+### Linting and Syntax Highlighting
+
+We highly recommend you use these plugins, as we'll be using linters for Python and JS to encourage good programming practices, and the Django extension provides better support for Django.
+[ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+[Django](https://marketplace.visualstudio.com/items?itemName=batisteo.vscode-django)
+[Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+
+### Appearance
+
+You might want to consider using these, as they improve the look and feel of VS Code.
+[Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
+[Settings Sync](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync)
+[Material Theme](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-material-theme)
+[Trailing Spaces](https://marketplace.visualstudio.com/items?itemName=shardulm94.trailing-spaces)
+
 ## Recommended Settings
 
-### Running Django Server
+None right now.
+
+### Automatically Running the Django Server
 
 Add this to `.vscode/launch.json` (or create if it doesn't exist). 
 
