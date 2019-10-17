@@ -1,4 +1,4 @@
-# VS Code Setup(In Progress)
+# VS Code Setup
 
 We recommend to use VS Code for the project, as it is very flexible and will work for both backend and frontend. It also has a variety of plugins that will assist in the developing of the project.
 
