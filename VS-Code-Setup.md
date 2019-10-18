@@ -7,9 +7,12 @@ We recommend to use VS Code for the project, as it is very flexible and will wor
 ### Linting and Syntax Highlighting
 
 We highly recommend you use these plugins, as we'll be using linters for Python and JS to encourage good programming practices, and the Django extension provides better support for Django.
-[ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
-[Django](https://marketplace.visualstudio.com/items?itemName=batisteo.vscode-django)
-[Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+
+- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+
+- [Django](https://marketplace.visualstudio.com/items?itemName=batisteo.vscode-django)
+
+- [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 
 ### Appearance
 
