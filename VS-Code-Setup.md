@@ -43,6 +43,7 @@ Make sure you've created a python virtual environment (see the main README of th
 }
 ```
 Pressing `F5` will automatically run the Django server. This also will allow you to set breakpoints and step through the program with a debugger.
+### Auto-linting with ESLint
 
 To automatically lint your JavaScript and TypeScript code, create a file in the `.vscode` directory called `settings.json`, just like you did for `launch.json`. Populate it with the code below:
 ```
