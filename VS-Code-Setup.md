@@ -59,4 +59,4 @@ To automatically lint your JavaScript and TypeScript code, create a file in the 
 }
 
 ```
-Now, VSCode will automatically lint your code whenever you save a file. It will also automatically fix small issues like indentation.
+Now, VSCode will automatically lint your code whenever you save a file. It will also automatically fix small issues like indentation. If you'd rather have ESLint as you type your code, change the value of `eslint.run` to `onType` rather than `onSave`.
