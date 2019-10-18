@@ -46,48 +46,17 @@ Pressing `F5` will automatically run the Django server. This also will allow you
 
 To automatically lint your JavaScript and TypeScript code, create a file in the `.vscode` directory called `settings.json`, just like you did for `launch.json`. Populate it with the code below:
 ```
-module.exports = {
-  env: {
-    es6: true,
-    node: true,
-  },
-  extends: [
-    'airbnb',
-  ],
-  globals: {
-    Atomics: 'readonly',
-    SharedArrayBuffer: 'readonly',
-  },
-  parser: '@typescript-eslint/parser',
-  parserOptions: {
-    ecmaFeatures: {
-      jsx: true,
-    },
-    ecmaVersion: 2018,
-    sourceType: 'module',
-  },
-  plugins: [
-    'react',
-    '@typescript-eslint',
-    'import',
-  ],
-  rules: {
-    "import/no-extraneous-dependencies": "off",
-    "react/jsx-filename-extension": [1, {"extensions": [".jsx", ".tsx"]}],
-  },
-  globals: {
-    "document": false
-  },
-  settings: {
-    "import/parsers": {
-      "@typescript-eslint/parser": [".ts", ".tsx"],
-    },
-    "import/resolver": {
-      "typescript": {
-        "alwaysTryTypes": true
-      }
-    }
-  },
-};
+{
+	"eslint.run": "onSave",
+	"eslint.autoFixOnSave": true,
+	"eslint.validate": [
+		"javascript",
+		"javascriptreact",
+		{"language": "typescript", "autoFix": true},
+		{"language": "typescriptreact", "autoFix": true}
+	],
+	"eslint.workingDirectories": ["./autoscheduler/frontend/src"],
+}
+
 ```
 Now, VSCode will automatically lint your code whenever you save a file. It will also automatically fix small issues like indentation.
