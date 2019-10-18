@@ -24,7 +24,7 @@ You might want to consider using these, as they improve the look and feel of VS 
 
 None right now.
 
-## Automatically Running the Django Server
+### Automatically Running the Django Server
 Make sure you've created a python virtual environment (see the main README of the project), and set it your project's python interpreter by pressing Ctrl+Shift+P and selecting "Python: Select Interpreter", then selecting your virtual environment (it should be in the current folder, and the name should contain "venv"). Then, add this to `.vscode/launch.json` (or create if it doesn't exist).:
 ```
 {
