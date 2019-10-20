@@ -7,7 +7,13 @@ better assist our designer Caleb with designing with website.
 
 We'll be using [Material Design](https://material.io/design/), as it's a simple
 standard that also has a lot of frontend library components for React
-implemented for it already.
+implemented for it already. While we're using this standards
+
+## References
+
+A list of reference websites. Doesn't necessarily have to be a scheduler
+website, mainly for the overall look and feel for it. Will also include the
+prototypes that we make.
 
 ## Main Webpage
 
