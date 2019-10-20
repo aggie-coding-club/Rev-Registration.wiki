@@ -5,8 +5,9 @@ better assist our designer Caleb with designing with website.
 
 ## General Info
 
-We'll be using [Material Design](), as it's a simple standard that has a lot of
-frontend library components for React.
+We'll be using [Material Design](https://material.io/design/), as it's a simple
+standard that also has a lot of frontend library components for React
+implemented for it already.
 
 ## Main Webpage
 
