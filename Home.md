@@ -7,6 +7,7 @@
 ## Info
 
 - [Project Specifications](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Project-Specifications)
+- [Design Outline](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Design-Outline)
 
 ### Versioning Plan
 
