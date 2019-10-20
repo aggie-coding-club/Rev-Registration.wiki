@@ -16,6 +16,7 @@ The main webpage will need(rougly):
 - Course Search
   - Search for a *course*, such as given "CSCE" and "12", would show "CSCE 121",
   and show like its title(and maybe the amount of sections it has)
+  - Selecting a course here would add it to the list of selected courses
 - Section Search
   - Given a course, show all of the sections that it has, with each including:
     - Meeting Times
@@ -30,9 +31,9 @@ The main webpage will need(rougly):
     - Either have some list of multiple schedules, or perhaps have a "tabbing"
     mechanism with different schedules in each?
   - Also might need a way to have like one "main" schedule
-- Some way to generate CRN's for all of the classes, so you can plug them
+- Some place to generate/show CRN's for all of the classes, so you can plug them
 directly into Howdy.
 - A place to log in with Google
 - Currently selected courses to be searching for
 - A place for locked in sections that you know you want(that the schedule
-generator will use to find schedules that fit around them)
+generator will use to find schedules that fit around them).
