@@ -16,30 +16,24 @@ website, mainly for the overall look and feel for it. Will also include the
 prototypes that we make.
 
 ## Main Webpage
-
-The main webpage will need(rougly):
-
-- Course Search
-  - Search for a *course*, such as given "CSCE" and "12", would show "CSCE 121",
-  and show like its title(and maybe the amount of sections it has)
-  - Selecting a course here would add it to the list of selected courses
-- Section Search
-  - Given a course, show all of the sections that it has, with each including:
-    - Meeting Times
-      - May be multiple(lecture & lab), and may be at different buildings
-    - Instructor
-      - Average grade distribution for previous semesters? Averaged
-    - Currently enrolled students/available seats, max seats/enrollment
-    - Credit hours?
-  - Similar to what Aggie Scheduler has
+On our main page, we need to have:
+- Course & Section search
+  - Course Search
+    - Differentiate honors sections somehow (H after class name?)
+    - Or have a check box to show honors sections only
+  - Section(I want a particular section)
+    - Be able to select all courses of an instructor
+    - Settings Dialog
+      - Select Web only, Honors only, etc
+    - Select out a pool of courses that you potentially want
+    - Individual Sections
+      - Meeting times
+      - Instructor w/ past GPA distributions
 - Displaying schedules
-  - Need some way to display *multiple* schedules.
-    - Either have some list of multiple schedules, or perhaps have a "tabbing"
-    mechanism with different schedules in each?
-  - Also might need a way to have like one "main" schedule
-- Some place to generate/show CRN's for all of the classes, so you can plug them
-directly into Howdy.
+  - Store schedule that you may want for later
+  - Show a list of schedules that were generated (possibly using tabs)
+  - Also have a basic/non-graphic view
+- Some place to generate/show CRN's for all of the classes, so you can plug them directly into Howdy.
 - A place to log in with Google
 - Currently selected courses to be searching for
-- A place for locked in sections that you know you want(that the schedule
-generator will use to find schedules that fit around them).
+- A place to lock in sections that you know you want (that the schedule generator will use to find schedules that fit around them).
