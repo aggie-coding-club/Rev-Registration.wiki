@@ -28,10 +28,11 @@ On our main page, we need to have:
     - Select out a pool of courses that you potentially want
     - Individual Sections
       - Meeting times
+        - May be multiple(lecture & lab), and may be at different buildings
       - Instructor w/ past GPA distributions
 - Displaying schedules
   - Store schedule that you may want for later
-  - Show a list of schedules that were generated (possibly using tabs)
+  - Show a list of schedules that were generated (possibly using tabs, or a vertical-scrollable list)
   - Also have a basic/non-graphic view
 - Some place to generate/show CRN's for all of the classes, so you can plug them directly into Howdy.
 - A place to log in with Google
