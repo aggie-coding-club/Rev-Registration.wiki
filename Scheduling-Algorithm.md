@@ -1,0 +1,13 @@
+# Scheduling Algorithm
+This will go a bit more into specifics of what exactly our scheduling algorithm needs to do, and some resources + different approaches we can take for it.
+
+## Background
+This is actually a pretty popular problem/algorithm in the CS world, and as such there are a bunch of resources we can use to solve the problem. The problem is [NP-Complete](https://en.wikipedia.org/wiki/NP-completeness). 
+
+## Goals for our Algorithm
+We would like to be able to add priorities to schedules, including:
+- Minimize time between courses
+- Maximize average overall instructor GPA distribution
+- Minimize distance between courses
+
+Likewise, we'd also like each schedule to have a certain score, with 100 being the most optimal possible course.
