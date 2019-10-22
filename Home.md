@@ -13,3 +13,7 @@
 
 - [Backend Versioning Plan](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Backend-Versioning-Plan)
 - [Frontend Versioning Plan](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Frontend-Versioning-Plan)
+
+## Something
+
+- [Scheduling Algorithm](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Scheduling-Algorithm)
