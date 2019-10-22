@@ -23,3 +23,7 @@ Likewise, we'd also like each schedule to have a certain score, with a score of 
 
 ## Approach
 Basic approach we can take
+
+1) Retrieve all of the sections for courses that don't have particular sections specified.
+2) Remove all of the sections whose times intersect with start/stop or break times.
+3) ?
