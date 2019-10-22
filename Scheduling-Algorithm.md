@@ -13,4 +13,4 @@ We would like to be able to add priorities to schedules, including:
 - Maximize average overall instructor GPA distribution
 - Minimize distance between courses
 
-Likewise, we'd also like each schedule to have a certain score, with 100 being the most optimal possible course.
+Likewise, we'd also like each schedule to have a certain score, with a score of 100 being the most optimal possible course.
