@@ -21,7 +21,7 @@ On our main page, we need to have:
   - Course Search
     - Differentiate honors sections somehow (H after class name?)
     - Or have a check box to show honors sections only
-  - Section(I want a particular section)
+  - Section("I want a particular section")
     - Be able to select all courses of an instructor
     - Settings Dialog
       - Select Web only, Honors only, etc
