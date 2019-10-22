@@ -13,7 +13,7 @@ I'd rather avoid using overly-complex techniques like genetic algorithms and neu
 We would like to be able to add priorities to schedules, including:
 - Minimize time between courses
 - Maximize average overall instructor GPA distribution
-  - If an instructor doesn't have a GPA distribution for the course(first time teaching it), what GPA distribution should we set for them? How does a instructor with a GPA distribution of 2.7 compare with someone who hasn't taught the course before?
+  - If an instructor doesn't have a GPA distribution for the course(first time teaching it), what GPA distribution should we set for them? How does a instructor with a GPA distribution of 2.0 compare with someone who hasn't taught the course before?
 - Minimize distance between courses
 
 Likewise, we'd also like each schedule to have a certain score, with a score of 100 being the most optimal possible course.
