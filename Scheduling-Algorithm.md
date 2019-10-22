@@ -14,3 +14,12 @@ We would like to be able to add priorities to schedules, including:
 - Minimize distance between courses
 
 Likewise, we'd also like each schedule to have a certain score, with a score of 100 being the most optimal possible course.
+
+## Inputs
+- List of courses(CSCE 221, CSCE 222, MATH 152, ENGL 104)
+- Each course may only have a subset of sections that the user decided out of.
+- Start/Stop times
+- Break times
+
+## Approach
+Basic approach we can take
