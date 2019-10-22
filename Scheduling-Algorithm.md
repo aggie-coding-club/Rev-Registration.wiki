@@ -1,10 +1,11 @@
 # Scheduling Algorithm
 This will go a bit more into specifics of what exactly our scheduling algorithm needs to do, and some resources + different approaches we can take for it.
 
-Some common approaches include dynamic programming, genetic algorithms, and neural networks. 
 
 ## Background
 This is actually a pretty common problem/algorithm in the CS world, and as such there are a bunch of resources we can use to solve the problem. It is a form of a [constraint-satisfaction problem](https://en.wikipedia.org/wiki/Constraint_satisfaction_problem) and is [NP-Complete](https://en.wikipedia.org/wiki/NP-completeness).
+
+Some common approaches include dynamic programming, genetic algorithms, and neural networks. 
 
 ## Goals for our Algorithm
 We would like to be able to add priorities to schedules, including:
