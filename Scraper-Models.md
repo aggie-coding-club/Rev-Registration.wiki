@@ -1,5 +1,3 @@
-# Scraper Models
-
 ## Course
 
 - Department
