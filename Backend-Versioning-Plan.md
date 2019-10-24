@@ -13,6 +13,10 @@
 
 - Can generate rudimentary possible schedules
 
+## Version 0.4
+
+- Prioritize schedules based on user preferences
+
 ## Version 0.5
 
 - Saving sessions for a user
