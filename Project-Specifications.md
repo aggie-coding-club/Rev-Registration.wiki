@@ -1,5 +1,3 @@
-# Project Specifications(In Progress)
-
 ## Frontend
 
 - Table/grid schedule layout for displaying courses / a schedule
