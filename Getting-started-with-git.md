@@ -1,5 +1,3 @@
-# Getting started with git
-
 Is this your first time using git? If so, we recommend to use [GitHub Desktop](https://desktop.github.com/) as the interface is a lot easier to grasp at first than going straight into the command line. However, if you would like to understand git to the fullest, we do recommend using it from the command line.
 
 Before you do any of that, you'll need to [download git](https://git-scm.com/downloads).
