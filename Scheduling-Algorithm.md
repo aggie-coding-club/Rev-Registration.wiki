@@ -1,4 +1,3 @@
-# Scheduling Algorithm
 This will go a bit more into specifics of what exactly our scheduling algorithm needs to do, and some resources + different approaches we can take for it.
 
 
