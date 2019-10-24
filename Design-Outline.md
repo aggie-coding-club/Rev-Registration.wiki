@@ -1,5 +1,3 @@
-# Design Outline
-
 This is an outline for what we need for the design of the website, in order to
 better assist our designer Caleb with designing with website.
 
