@@ -7,7 +7,6 @@
 
 - Basic API retrieval of models
   - Such as retrieving a list of courses given "CSCE-3" - aka Course Search
-- Google Authentication?
 
 ## Version 0.3
 
@@ -21,6 +20,7 @@
 
 - Saving sessions for a user
   - As in save their sessions for later use
+  - Google Authentication?
 
 ## Version 1.0
 
