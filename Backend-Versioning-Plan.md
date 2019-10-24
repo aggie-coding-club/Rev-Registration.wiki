@@ -1,5 +1,3 @@
-# Backend Versioning Plan (In progress)
-
 ## Version 0.1
 
 - Scraping Howdy/Compassxe and filling the database
