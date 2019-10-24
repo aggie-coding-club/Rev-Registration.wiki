@@ -1,5 +1,3 @@
-# Frontend Versioning Plan (In progress)
-
 What we want/need to do with the frontend(basically the feature list) is going to outline what we need
 on the back-end, so it's important that we determine the design & needed features as soon as we can
 
