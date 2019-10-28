@@ -32,6 +32,7 @@ On our main page, we need to have:
 - Displaying schedules
   - Store schedule that you may want for later
   - Show a list of schedules that were generated (possibly using tabs, or a vertical-scrollable list)
+    - Give a summary of each generated schedule
   - Also have a basic/non-graphic view
 - Some place to generate/show CRN's for all of the classes, so you can plug them directly into Howdy.
 - A place to log in with Google
