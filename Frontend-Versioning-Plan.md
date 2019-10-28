@@ -17,9 +17,15 @@ on the back-end, so it's important that we determine the design & needed feature
 
 ## Version 0.3
 
-- Google log in
+- Connect to backend
+
+## Version 0.4
+
+- Sign in with Google
 
 ## Version 0.5
+
+- Mobile-friendly version
 
 ## Version 0.7
 
