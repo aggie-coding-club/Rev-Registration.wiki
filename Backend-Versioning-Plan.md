@@ -5,7 +5,8 @@
 
 ## Version 0.2
 
-- Probably scraping of grade distributions
+- Scraping grade distributions
+  - Last step for completing scraping
 - Basic API retrieval of models
   - Such as retrieving a list of courses given "CSCE-3" - aka Course Search
 
