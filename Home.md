@@ -1,7 +1,7 @@
 ## Project Setup and Install
 
 - [Setup ZenHub](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Setup-ZenHub)
-- [Setup Pylint](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Pylint)
+- [Setup Pylint](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Setup-Pylint)
 - [VSCode Setup](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/VS-Code-Setup)
 - [Getting start with git](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Getting-started-with-git)
 
