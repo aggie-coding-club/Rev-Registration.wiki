@@ -2,7 +2,6 @@
 
 - Scraping Howdy/Compassxe and filling the database
   - Includes making the models for it
-- Possibly scraping grade distributions
 
 ## Version 0.2
 
