@@ -62,3 +62,37 @@ To automatically lint your JavaScript and TypeScript code, create a file in the 
 
 ```
 Now, VSCode will automatically lint your code whenever you save a file. It will also automatically fix small issues like indentation. If you'd rather have ESLint as you type your code, change the value of `eslint.run` to `onType` rather than `onSave`.
+
+### Tasks for building/testing
+
+In `.vscode/tasks.json`, put the following:
+```
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "npm",
+            "script": "build",
+            "path": "autoscheduler/frontend/src/",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "type": "npm",
+            "script": "test",
+            "path": "autoscheduler/frontend/src/",
+            "group": "test",
+            "problemMatcher": []
+        },
+        {
+            "type": "typescript",
+            "tsconfig": "autoscheduler/frontend/src/tsconfig.json",
+            "problemMatcher": [
+                "$tsc"
+            ],
+            "group": "build"
+        },
+    ]
+}
+```
+This will make tasks for compiling typescript, building with npm, and running frontend tests. To run tasks, you should make a keyboard shortcut for `Tasks: Run Task` (ctrl+shift+P-> Preferences: Open Keyboard Shortcuts), then use this shortcut and select the task you want to run.
