@@ -2,9 +2,11 @@
 
 - Scraping Howdy/Compassxe and filling the database
   - Includes making the models for it
+- Possibly scraping grade distributions
 
 ## Version 0.2
 
+- Probably scraping of grade distributions
 - Basic API retrieval of models
   - Such as retrieving a list of courses given "CSCE-3" - aka Course Search
 
