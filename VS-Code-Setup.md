@@ -9,6 +9,7 @@ We highly recommend you use these plugins, as we'll be using linters for Python 
 - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 - [Django](https://marketplace.visualstudio.com/items?itemName=batisteo.vscode-django)
 - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+- [Jest](https://github.com/jest-community/vscode-jest)
 
 ### Appearance
 
