@@ -75,21 +75,21 @@ In `.vscode/tasks.json`, put the following:
             "script": "build",
             "path": "autoscheduler/frontend/src/",
             "group": "build",
-            "problemMatcher": []
         },
         {
             "type": "npm",
             "script": "test",
             "path": "autoscheduler/frontend/src/",
             "group": "test",
-            "problemMatcher": []
         },
         {
             "type": "npm",
             "script": "dev",
             "path": "autoscheduler/frontend/src/",
-            "group": "build",
-            "problemMatcher": []
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
         },
     ]
 }
