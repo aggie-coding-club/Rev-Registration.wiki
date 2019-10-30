@@ -10,6 +10,7 @@ on the back-end, so it's important that we determine the design & needed feature
 - Basic UI implementation
   - Schedule display(outline)
   - Course search + section displaying(outline, not the cells)
+- Redux types and basic actions+reducers
 
 ## Version 0.2
 
