@@ -85,14 +85,13 @@ In `.vscode/tasks.json`, put the following:
             "problemMatcher": []
         },
         {
-            "type": "typescript",
-            "tsconfig": "autoscheduler/frontend/src/tsconfig.json",
-            "problemMatcher": [
-                "$tsc"
-            ],
-            "group": "build"
+            "type": "npm",
+            "script": "dev",
+            "path": "autoscheduler/frontend/src/",
+            "group": "build",
+            "problemMatcher": []
         },
     ]
 }
 ```
-This will make tasks for compiling typescript, building with npm, and running frontend tests. To run tasks, you should make a keyboard shortcut for `Tasks: Run Task` (ctrl+shift+P-> Preferences: Open Keyboard Shortcuts), then use this shortcut and select the task you want to run.
+This will make tasks for building with npm and running frontend tests. To run tasks, you should make a keyboard shortcut for `Tasks: Run Task` (ctrl+shift+P-> Preferences: Open Keyboard Shortcuts), then use this shortcut and select the task you want to run.
