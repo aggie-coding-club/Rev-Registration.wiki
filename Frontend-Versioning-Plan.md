@@ -26,7 +26,7 @@ on the back-end, so it's important that we determine the design & needed feature
 
 ## Version 0.5
 
-- Mobile-friendly version
+- Mobile-friendly version?
 
 ## Version 0.7
 
