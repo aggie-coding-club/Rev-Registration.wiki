@@ -19,3 +19,7 @@
 ## Something
 
 - [Scheduling Algorithm](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Scheduling-Algorithm)
+
+## Misc
+
+- [Meeting Types](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Meeting-Types)
