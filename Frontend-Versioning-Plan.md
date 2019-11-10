@@ -8,7 +8,9 @@ on the back-end, so it's important that we determine the design & needed feature
 ## Version 0.1
 
 - Basic UI implementation
+  - Landing Page
   - Schedule display(outline)
+    - Meeting Card & Schedule component
   - Course search + section displaying(outline, not the cells)
 - Redux types and basic actions+reducers
 
