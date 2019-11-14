@@ -16,6 +16,10 @@
 - [Backend Versioning Plan](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Backend-Versioning-Plan)
 - [Frontend Versioning Plan](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Frontend-Versioning-Plan)
 
+## Standards
+
+- [Unit Testing Standards](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Unit-Testing-Standards)
+
 ## Something
 
 - [Scheduling Algorithm](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Scheduling-Algorithm)
