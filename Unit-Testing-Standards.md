@@ -1,5 +1,5 @@
 ## Practices
-- Name tests with the pattern similar to [Subject]_[Scenario]_[ExpectedResult] or something similar.
+- Name tests with the pattern similar to [Subject]\_[Scenario]\_[ExpectedResult] or something similar.
 - Organize tests by *Arrange, Act, Assert*
   - First set up, or *Arrange*, what is needed for the test
   - Then call the method, or *Act*
