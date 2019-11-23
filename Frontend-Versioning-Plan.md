@@ -11,12 +11,12 @@ on the back-end, so it's important that we determine the design & needed feature
   - Landing Page
   - Schedule display(outline)
     - Meeting Card & Schedule component
-  - Course search + section displaying(outline, not the cells)
 - Redux types and basic actions+reducers
 
 ## Version 0.2
 
-- Schedule/courses display
+- Course selection view
+  - Includes basic API retrieval
 
 ## Version 0.3
 
