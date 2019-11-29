@@ -17,6 +17,7 @@ on the back-end, so it's important that we determine the design & needed feature
 
 - Course selection view
   - Includes basic API retrieval
+- Time selection
 
 ## Version 0.3
 
