@@ -22,7 +22,7 @@ on the back-end, so it's important that we determine the design & needed feature
 
 ## Version 0.3
 
-- Connect to backend
+- Fully connect to backend
 
 ## Version 0.4
 
