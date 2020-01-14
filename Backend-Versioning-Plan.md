@@ -13,6 +13,8 @@
 ## Version 0.3
 
 - Can generate rudimentary possible schedules
+- Full connection w/ frontend
+  - This is more so on the frontend side.
 
 ## Version 0.4
 
