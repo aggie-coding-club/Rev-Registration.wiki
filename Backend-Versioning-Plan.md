@@ -17,6 +17,7 @@
 ## Version 0.4
 
 - Prioritize schedules based on user preferences
+- Deploy to server?
 
 ## Version 0.5
 
