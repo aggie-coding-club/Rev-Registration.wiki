@@ -26,6 +26,7 @@ on the back-end, so it's important that we determine the design & needed feature
 
 ## Version 0.4
 
+- Deploy to server?
 - Sign in with Google
 
 ## Version 0.5
