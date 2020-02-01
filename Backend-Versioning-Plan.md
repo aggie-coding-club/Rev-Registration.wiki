@@ -26,6 +26,7 @@
 - Saving sessions for a user
   - As in save their sessions for later use
   - Google Authentication?
+- Add requesting class enrollment count to be updated
 
 ## Version 1.0
 
