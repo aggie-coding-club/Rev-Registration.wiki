@@ -20,6 +20,7 @@
 
 - Prioritize schedules based on user preferences
 - Deploy to server?
+  - Will need to add helpers so we can scrape *all* depts, courses, and grades from like 2013 - upcoming semester.
 
 ## Version 0.5
 
