@@ -23,6 +23,11 @@ on the back-end, so it's important that we determine the design & needed feature
 ## Version 0.3
 
 - Fully connect to backend
+  - Connect terms to landing page
+  - Connect course search to course selection view
+  - Connect sections to course selection view
+- Connect landing page with main scheduling page
+- Add grade distribution displaying
 
 ## Version 0.4
 
