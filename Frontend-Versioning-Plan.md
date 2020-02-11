@@ -1,11 +1,11 @@
 What we want/need to do with the frontend(basically the feature list) is going to outline what we need
 on the back-end, so it's important that we determine the design & needed features as soon as we can
 
-## Version 0.0
+## Version 0.0 (Completed)
 
 - Rough UI design & theme
 
-## Version 0.1
+## Version 0.1 (Completed)
 
 - Basic UI implementation
   - Landing Page
