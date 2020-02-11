@@ -1,4 +1,4 @@
-## Version 0.1
+## Version 0.1 (Completed)
 
 - Scraping Howdy/Compassxe and filling the database
   - Includes making the models for it
