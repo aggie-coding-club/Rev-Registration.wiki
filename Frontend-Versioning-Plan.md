@@ -15,13 +15,15 @@ on the back-end, so it's important that we determine the design & needed feature
 
 ## Version 0.2
 
-- Course selection view
+- Course picker view
   - ~~Includes basic API retrieval~~ - moved to Version 0.3
 - Time availability selection
   - As in selecting what times they want classes.
 
 ## Version 0.3
 
+- Add full (rough) course selection / schedule view page
+  - As in, the main page where course search & schedule viewing will take place.
 - Fully connect to backend
   - Connect terms to landing page
   - Connect course search to course selection view
