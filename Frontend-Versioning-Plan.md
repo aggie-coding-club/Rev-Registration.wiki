@@ -29,10 +29,10 @@ on the back-end, so it's important that we determine the design & needed feature
   - Connect course search to course selection view
   - Connect sections to course selection view
 - Connect landing page with main scheduling page
-- Add grade distribution displaying
 
 ## Version 0.4
 
+- Add grade distribution displaying
 - Deploy to server?
 - Sign in with Google
 
