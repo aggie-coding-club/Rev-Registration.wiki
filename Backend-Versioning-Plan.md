@@ -12,6 +12,7 @@
 
 ## Version 0.3
 
+- Add grade distribution route
 - Can generate rudimentary possible schedules
 - Full connection w/ frontend
   - This is more so on the frontend side.
