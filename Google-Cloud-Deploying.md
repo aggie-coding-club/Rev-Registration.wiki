@@ -7,4 +7,4 @@
 ## Deploying to Google Storage (for static files)
 
 - `python manage.py collectstatic` to collect all of the static files
-- `gsutil cp -r static/ gs://bucketautoschedulertest`
+- `gsutil -m cp -r static/ gs://bucketautoschedulertest`
