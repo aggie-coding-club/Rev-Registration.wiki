@@ -9,3 +9,8 @@
 - `python manage.py collectstatic` to collect all of the static files
 - `cd static/`
 - `gsutil -m cp -r . gs://bucketautoschedulertest`
+
+## Connecting to Google Cloud SQL (for database)
+
+- `export SETTINGS_MODE=prod`
+- `./cloud_sql_proxy.exe -instances=autoschedulertest:us-central1:dbautoschedulertest=tcp:3306`
