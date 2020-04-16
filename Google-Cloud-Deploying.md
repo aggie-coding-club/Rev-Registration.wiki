@@ -9,10 +9,10 @@
 - `export SETTINGS_MODE=prod`
 - `python manage.py collectstatic` to collect all of the static files
 - `cd static/`
-- `gsutil -m cp -r . gs://bucketautoschedulertest`
+- `gsutil -m cp -r . gs://storagebucketname`
 
 ## Connecting to Google Cloud SQL (for database)
 
 - `export SETTINGS_MODE=prod`
-- `./cloud_sql_proxy.exe -instances=autoschedulertest:us-central1:dbautoschedulertest=tcp:3306`
+- `./cloud_sql_proxy.exe -instances=projectid:us-central1:dbname=tcp:3306`
 - You can download the Google Cloud Sql Proxy from [here](https://cloud.google.com/sql/docs/postgres/connect-external-app?hl=en_US#proxy)
