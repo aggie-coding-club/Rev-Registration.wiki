@@ -1,5 +1,6 @@
 ## Deploying to Google App Engine
 
+- If you haven't done this before, run `gcloud init`
 - `cd autoscheduler`
 - `gcloud app deploy`
 - Might have to log in / set something first?
