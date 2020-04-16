@@ -3,7 +3,6 @@
 - If you haven't done this before, run `gcloud init`
 - `cd autoscheduler`
 - `gcloud app deploy`
-- Might have to log in / set something first?
 
 ## Deploying to Google Storage (for static files)
 
