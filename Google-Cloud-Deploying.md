@@ -15,3 +15,4 @@
 
 - `export SETTINGS_MODE=prod`
 - `./cloud_sql_proxy.exe -instances=autoschedulertest:us-central1:dbautoschedulertest=tcp:3306`
+- You can download the Google Cloud Sql Proxy from [here](https://cloud.google.com/sql/docs/postgres/connect-external-app?hl=en_US#proxy)
