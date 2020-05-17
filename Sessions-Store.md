@@ -1,8 +1,8 @@
 ## Session format
-```json
+```text
 {
-    "user_id": "email@google.com",
-    "last_term": "201931",
+    "user_id": "email@google.com", // Used so we can access their name
+    "last_term": "201931",  // Used so we can get the last term in case it's wiped (i.e. refreshing on /schedule)
     "terms_data": {
         "201931": {
             "coursecards": [
