@@ -18,7 +18,8 @@
             "availabilites": [
                 {
                     "startTime": 1000,
-                    "endTime": 1100
+                    "endTime": 1100,
+                    "day": 0
                 }
             ],
             "savedschedules": [
