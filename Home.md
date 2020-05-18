@@ -20,10 +20,12 @@
 
 - [Unit Testing Standards](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Unit-Testing-Standards)
 
-## Something
+## Project Documentation/Logistics
 
 - [Scheduling Algorithm](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Scheduling-Algorithm)
+- [Sessions Store](https://github.com/aggie-coding-club/Rev-Registration/wiki/Sessions-Store)
 
 ## Misc
 
 - [Meeting Types](https://github.com/aggie-coding-club/Automatic-Aggie-Scheduler/wiki/Meeting-Types)
+- [Google Cloud Deploying](https://github.com/aggie-coding-club/Rev-Registration/wiki/Google-Cloud-Deploying)
