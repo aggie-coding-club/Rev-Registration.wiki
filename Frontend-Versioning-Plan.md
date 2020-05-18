@@ -13,7 +13,7 @@ on the back-end, so it's important that we determine the design & needed feature
     - Meeting Card & Schedule component
 - Redux types and basic actions+reducers
 
-## Version 0.2
+## Version 0.2 (Completed)
 
 - Course picker view
   - ~~Includes basic API retrieval~~ - moved to Version 0.3
