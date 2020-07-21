@@ -13,6 +13,6 @@
 
 ## Connecting to Google Cloud SQL (for database)
 - If you don't know the database id, go to the [Google Cloud Console](https://console.cloud.google.com/), and on the menu to the left, click "SQL". If you're running your own project, create a PostgreSQL instance. If not, look at the Instance ID for the database.
-- `export SETTINGS_MODE=prod`
+- `export SETTINGS_MODE=proxy`
 - `./cloud_sql_proxy.exe -instances=projectid:us-central1:dbname=tcp:3306`
 - You can download the Google Cloud Sql Proxy from [here](https://cloud.google.com/sql/docs/postgres/connect-external-app?hl=en_US#proxy)
