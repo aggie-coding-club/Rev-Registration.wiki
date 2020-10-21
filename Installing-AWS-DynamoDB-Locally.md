@@ -9,3 +9,7 @@ This is Gannon jotting down how he got DynamoDB running locally
 6. (Probably optional) download the NoSQL Workbench https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/workbench.settingup.html
   a. No idea if it'll be needed
 7. Started just messing around with PynamoDB
+
+Some references
+- https://stackoverflow.com/questions/27329461/what-is-hash-and-range-primary-key
+- https://stackoverflow.com/questions/55152296/how-to-model-one-to-one-one-to-many-and-many-to-many-relationships-in-dynamodb
