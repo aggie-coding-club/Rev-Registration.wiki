@@ -7,6 +7,7 @@
 ## Deploying to Google Storage (for static files)
 
 - `export SETTINGS_MODE=static`
+- `cd autoscheduler/` (from project root)
 - `python manage.py collectstatic` to collect all of the static files
 - `cd static/`
 - `gsutil -m cp -r . gs://storagebucketname`
