@@ -10,6 +10,7 @@ We'll be using Pylint to improve our code's quality and readability, and you sho
 ```
 	"python.linting.pylintArgs": [
 		"--load-plugins",
-		"pylint_django"
+		"pylint_django",
+                "--django-settings-module=autoscheduler.settings.base"
 	],
 ```
