@@ -49,15 +49,19 @@ Pressing `F5` will automatically run the Django server. This also will allow you
 To automatically lint your JavaScript and TypeScript code, create a file in the `.vscode` directory called `settings.json`, just like you did for `launch.json`. Populate it with the code below:
 ```
 {
-	"eslint.run": "onSave",
-	"eslint.autoFixOnSave": true,
+    "eslint.run": "onSave",
 	"eslint.validate": [
 		"javascript",
-		"javascriptreact",
-		{"language": "typescript", "autoFix": true},
-		{"language": "typescriptreact", "autoFix": true}
+        "javascriptreact",
+        "typescript",
+        "typescriptreact"
 	],
-	"eslint.workingDirectories": ["./autoscheduler/frontend/src"],
+    "eslint.workingDirectories": [
+        "./autoscheduler/frontend/src"
+    ],
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": true
+    },
 }
 
 ```
